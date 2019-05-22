@@ -18,6 +18,10 @@ Bind a key to the related action `TruckSimulatorPlugin.SwitchDisplayUnit`, and t
 
 Each of the trucks has a range indicated on the RPM gauge, that lets you know if you're in the econimical range. This flips to true when that is the case.
 
+## `[TruckSimulatorPlugin.Job.NextRestWarning]`
+
+Switches to true whenever you have less than one "hour" remaining till your next required rest stop.
+
 ## `[TruckSimulatorPlugin.Job.OverSpeedLimit]`
 
 A simple flag that moves to true when you're over the speed limit. The speed limit in this case is considered to be the current speed limit of the road, plus one. This ensures that there is a small margin available, so that speeds that "match" aren't considered over the limit.
