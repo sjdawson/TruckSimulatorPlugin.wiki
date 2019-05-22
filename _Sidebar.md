@@ -1,10 +1,10 @@
 ### Getting started
-- [Installation](Home.md#Installation)
+- [Installation](Home#Installation)
 
 ### The plugin
-- [Actions](Actions.md)
-- [Events](Events.md)
-- [Properties](Properties.md)
+- [Actions](Actions)
+- [Events](Events)
+- [Properties](Properties)
 
 ### Development
-- [Roadmap](Roadmap.md)
+- [Roadmap](Roadmap)
