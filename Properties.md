@@ -18,6 +18,8 @@ Bind a key to the related action `TruckSimulatorPlugin.SwitchDisplayUnit`, and t
 
 Each of the trucks has a range indicated on the RPM gauge, that lets you know if you're in the econimical range. This flips to true when that is the case.
 
+> This property is considered Work in Progress, and may not reflect the RPM range of all trucks.
+
 ## `[TruckSimulatorPlugin.Job.NextRestWarning]`
 
 Switches to true whenever you have less than one "hour" remaining till your next required rest stop.
@@ -33,3 +35,19 @@ As you rise above the speed limit, this moves from 0-1 representing a percentage
 ## `[TruckSimulatorPlugin.Lights.HazardWarningActive]`
 
 A shortcut method that checks to see if both left and right turn signals are "active". This is only ever the case when the hazard warning lights are showing.
+
+
+## `[TruckSimulatorPlugin.Navigation.Minutes]`
+
+Intended to be used with the following properties;
+* `[TruckSimulatorPlugin.Navigation.TotalHoursLeft]`
+
+To show the minutes that go alongside the current days or hours remaining.
+
+## `[TruckSimulatorPlugin.Navigation.TotalDaysLeft]`
+
+Returns the total number of days remaining as set by navigation.
+
+## `[TruckSimulatorPlugin.Navigation.TotalHoursLeft]`
+
+Returns the total number of hours remaining as set by navigation.
