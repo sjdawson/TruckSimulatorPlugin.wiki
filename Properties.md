@@ -78,7 +78,7 @@ Returns the total number of days remaining as set by the current job.
 
 ## Lights
 
-### `[TruckSimulatorPlugin.Lights.HazardWarningActive]`
+### `[TruckSimulatorPlugin.Lights.HazardWarningOn]`
 
 A shortcut method that checks to see if both left and right turn signals are on.
 This is only ever the case when the hazard warning lights are showing.
