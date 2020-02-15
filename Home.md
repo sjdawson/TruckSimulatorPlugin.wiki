@@ -4,7 +4,7 @@ This plugin for [SimHub](https://www.simhubdash.com/) adds multiple new properti
 
 ## Installation
 
-Download the latest `.dll` file from [RaceDepartment](https://www.racedepartment.com/downloads/trucksimulatorplugin-for-simhub.26912/) or [releases page](https://github.com/sjdawson/TruckSimulatorPlugin/releases) here on GitHub.
+Download the latest `.dll` file the [releases page](https://github.com/sjdawson/TruckSimulatorPlugin/releases) here on GitHub.
 Place the `.dll` into your main SimHub directory, then restart SimHub. When it launches, it should detect that there's a new plugin available and ask if you want to use it.
 
 ## Documentation
