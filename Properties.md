@@ -1,5 +1,3 @@
-# Properties
-
 _These are the additional properties added by the TruckSimulatorPlugin, and a
 brief description of the functionality they add._
 
