@@ -1,3 +1,9 @@
 # Events
 
-At present, TruckSimulatorPlugin adds no new events to SimHub. If you have an idea for one, please submit it as an issue.
+_These are the additional events added by the TruckSimulatorPlugin, and a brief description of the functionality they add._
+
+## Damage
+
+### `DamageIncrease` 
+
+Triggers whenever your overall damage has increased.
