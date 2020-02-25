@@ -5,7 +5,7 @@ brief description of the functionality they add._
 
 ## Damage
 
-### `[TruckSimulatorPlugin.Damage.WearAverage]` 
+### `[TruckSimulatorPlugin.Damage.WearAverage]`
 
 The calculated average of all damage (Cabin, Chassis, Engine, Trailer,
 Transmission and Wheels) as a percentage. Useful to see an overall state of
@@ -36,6 +36,18 @@ you’re in the economical range. This flips to true when that is the case.
 
 > This property is currently considered Work in Progress, and may not reflect
 the RPM range of all trucks.
+
+### `[TruckSimulatorPlugin.Drivetrain.FuelRangeStable]`
+
+Reports the same as the `Drivetrain.FuelRange` property, but where it has a
+problem that means it drops down to 0 irregularly, this property will report the
+last known good value instead.
+
+## Engine
+
+### `[TruckSimulatorPlugin.Engine.Starting]`
+
+This will be true whilst the engine is starting up, but false otherwise.
 
 ## Job
 
