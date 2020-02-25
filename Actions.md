@@ -1,5 +1,3 @@
-# Actions
-
 _These are the additional actions added by the TruckSimulatorPlugin, and a
 brief description of the functionality they add._
 
