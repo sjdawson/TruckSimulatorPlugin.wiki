@@ -9,10 +9,27 @@ Triggers whenever you take damage to any part of your truck or trailer.
 
 ## Job
 
-### `JobStarted`
+### `JobTaken`
 
-Triggers whenever you start a new job.
+Triggers whenever you take a new job.
+
+### `JobLoading`
+
+Triggers whenever you are loading the cargo for a job.
+
+### `JobOngoing`
+
+Triggers whenever you've loaded the cargo and are about to move off.
 
 ### `JobCompleted`
 
 Triggered whenever a job has been completed.
+
+### `JobAbandoned`
+
+Triggered whenever a job has been abandoned.
+
+### `JobReset`
+
+Triggered whenever the `TruckSimulatorPlugin.ResetJobStatus` action has been
+invoked.

@@ -41,6 +41,12 @@ Reports the same as the `Drivetrain.FuelRange` property, but where it has a
 problem that means it drops down to 0 irregularly, this property will report the
 last known good value instead.
 
+### `[TruckSimulatorPlugin.Drivetrain.GearDashboard]`
+
+Reports largely the same as the `Drivetrain.GearDashboard` property, but takes
+into account crawler gears, and shows them as `C1` and `C2`. Reverse gears are
+shown as `R1`, `R2` etc instead of `-1`, `-2` and so on.
+
 ## Engine
 
 ### `[TruckSimulatorPlugin.Engine.Starting]`
@@ -52,6 +58,11 @@ This will be true whilst the engine is starting up, but false otherwise.
 ### `[TruckSimulatorPlugin.Job.InProgress]`
 
 Switches to true whenever you’re actively working on a job.
+
+### `[TruckSimulatorPlugin.Job.Status]`
+
+Is one of `none`, `taken`, `loading`, `ongoing`, `completed` or `abandoned`
+depending upon the status of the current job you're working on
 
 ### `[TruckSimulatorPlugin.Job.NextRestWarning]`
 
