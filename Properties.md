@@ -104,6 +104,35 @@ Returns the total number of days remaining as set by the current job.
 A shortcut method that checks to see if both left and right turn signals are on.
 This is only ever the case when the hazard warning lights are showing.
 
+## Localisation and ASCII safe variants
+
+### `[Job.ASCII.CitySource]`
+### `[Job.ASCII.CityDestination]`
+
+These two properties return ASCII safe variants of the city source and
+destination, allowing them to be safely used on displays which don't support
+extended character sets, such as the 16x2 and 20x4 LCD screens.
+
+### `[Job.L10N.CitySource]`
+### `[Job.L10N.CityDestination]`
+### `[Job.L10N.CountrySource]`
+### `[Job.L10N.CountryDestination]`
+
+These four properties display the city source and destination in a localised
+variant. For example, with the langague set to "English (United Kingdom)", this
+property will report "Copenhagen" instead of "København" which you get from the
+game's default SDK data.
+
+### `[Job.ASCII.L10N.CitySource]`
+### `[Job.ASCII.L10N.CityDestination]`
+### `[Job.ASCII.L10N.CountrySource]`
+### `[Job.ASCII.L10N.CountryDestination]`
+
+These four properties do the same as above, but in ASCII safe variants. For
+example, the French localisation "Saint-Alban-du-Rhône" is exactly the same, as
+it's a city in France, for display on LCD screens, these properties would
+convert to "Saint-Alban-du-Rhone" instead.
+
 ## Navigation
 
 ### `[TruckSimulatorPlugin.Navigation.Minutes]`
